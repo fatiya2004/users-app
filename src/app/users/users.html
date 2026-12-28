@@ -1,0 +1,21 @@
+﻿<h1>Users</h1>
+
+@if (loading()) {
+  <p>Loading...</p>
+}
+
+@if (error()) {
+  <p class="error">{{ error() }}</p>
+  <button (click)="loadUsers()">Try again</button>
+}
+
+<div class="list">
+  @for (user of users(); track user.id) {
+    <div class="user">
+      <h3>{{ user.name }}</h3>
+      <p>Email: {{ user.email }}</p>
+      <p>Phone: {{ user.phone }}</p>
+      <p>Company: {{ user.company.name }}</p>
+    </div>
+  }
+</div>

@@ -1,0 +1,47 @@
+﻿:host {
+  display: block;
+  max-width: 800px;
+  margin: 24px auto;
+  padding: 0 16px;
+  font-family: Arial, sans-serif;
+}
+
+h1 {
+  color: #1e3a8a;
+}
+
+.list {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+  gap: 12px;
+}
+
+.user {
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  padding: 10px 14px;
+  background: white;
+
+  h3 {
+    margin: 0 0 6px;
+    color: #1e3a8a;
+  }
+
+  p {
+    margin: 2px 0;
+    font-size: 14px;
+  }
+}
+
+.error {
+  color: #b91c1c;
+}
+
+button {
+  background: #1e3a8a;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  padding: 7px 14px;
+  cursor: pointer;
+}
